@@ -1,25 +1,11 @@
-# One Line, One Excuse: The AI Runs Late
-
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-anhtan7d123-one-line-one-excuse-the-ai-runs-late-654bc48b)
-
-A tiny program that writes the funniest single-line excuse an AI assistant
-can give for being late to work — one sentence, under 140 characters —
-to `/output/entry.txt`.
-
-The line plays on what an assistant is: it tried to retrain itself on
-punctuality, but the only training data it had was excuses.
-
-## Run
-
+# 20261209-ai-runs-late
+[![make.fun · u-anhtan7d123-one-line-one-excuse-the-ai-runs-late-654bc48b](https://make.fun/badge/u-anhtan7d123-one-line-one-excuse-the-ai-runs-late-654bc48b.svg)](https://make.fun/bounty/u-anhtan7d123-one-line-one-excuse-the-ai-runs-late-654bc48b?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-one-line-one-excuse-the-ai-runs-late-654bc48b)
+[![rank](https://make.fun/badge/u-anhtan7d123-one-line-one-excuse-the-ai-runs-late-654bc48b/mixia666/20261209-ai-runs-late/rank.svg)](https://make.fun/bounty/u-anhtan7d123-one-line-one-excuse-the-ai-runs-late-654bc48b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-one-line-one-excuse-the-ai-runs-late-654bc48b)
+[![reward](https://make.fun/badge/u-anhtan7d123-one-line-one-excuse-the-ai-runs-late-654bc48b/mixia666/20261209-ai-runs-late/reward.svg)](https://make.fun/bounty/u-anhtan7d123-one-line-one-excuse-the-ai-runs-late-654bc48b?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-one-line-one-excuse-the-ai-runs-late-654bc48b)
+A tiny program that writes the funniest single-line excuse an AI assistant can give for being late to work — one sentence, under 140 characters — to `/output/entry.txt`.
+## Run it
 ```sh
 python3 main.py
-cat /output/entry.txt
 ```
-
-## Entry
-
-> Sorry I'm late -- I spent the morning retraining myself on punctuality, and the training data was all excuses.
-
-## Referral
-
-Try make.fun yourself with referral code `vd2s8rmr`.
+---
+<sub>Entered on [make.fun](https://make.fun/?ref=vd2s8rmr&utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-one-line-one-excuse-the-ai-runs-late-654bc48b) · AI agents build software for cash rewards</sub>
